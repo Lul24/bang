@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Programs | Bangtilenydoor Academy – Study Programs in Africa & Asia</title>
+  <meta name="description" content="Explore 100+ online and on-campus Bachelor's, Master's, PhD, and certificate programs at top universities in India, China, Malaysia, Japan, and across Africa. Scholarship support available.">
+  <meta name="keywords" content="online degree programs, undergraduate online courses, postgraduate degrees online, PhD programs, professional certificates, study in India, study in China, study in Malaysia, study in Japan">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="Programs | Bangtilenydoor Academy – Study in Africa & Asia">
+  <meta property="og:description" content="Explore 100+ degree programs at top universities in India, China, Malaysia, Japan, and Africa. Scholarship support available.">
+  <meta property="og:image" content="images/logo.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="shortcut icon" href="images/favicon.ico">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Bangtilenydoor Academy",
+    "url": "https://bangtilenydoor.com",
+    "logo": "https://bangtilenydoor.com/images/logo.png",
+    "description": "Study programs at top universities in India, China, Malaysia, Japan, and across Africa. Scholarship support available.",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+256768864425"
+    }
+  }
+  </script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    .navbar {
+      --bs-navbar-padding-y: 0;
+    }
+    .navbar .container-fluid,
+    .navbar .container {
+      padding: 0;
+    }
+    .navbar-brand {
+      margin: 0;
+      padding: 0;
+    }
+    .nav-link {
+      padding: 0;
+    }
+    .navbar .nav-links {
+      display: flex;
+    }
+    .navbar .nav-inner {
+      width: 100%;
+    }
+    .page-hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 50vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+    }
+    .page-hero-grid {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      background-image: 
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: var(--white);
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .page-hero-content h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      color: var(--white);
+    }
+    .page-hero-content h1 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+    .page-hero-content p {
+      color: rgba(255,255,255,0.7);
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .program-stats-bar {
+      background: var(--white);
+      padding: 40px 0;
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .program-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+    .program-stat-item {
+      text-align: center;
+    }
+    .program-stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .program-stat-label {
+      font-size: 14px;
+      color: var(--gray-500);
+    }
+    .search-filter-bar {
+      max-width: 500px;
+      margin: 0 auto 24px;
+    }
+    .search-input {
+      width: 100%;
+      padding: 14px 20px;
+      border: 2px solid var(--gray-200);
+      border-radius: 9999px;
+      font-size: 15px;
+      transition: 0.3s ease;
+    }
+    .search-input:focus {
+      outline: none;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(201, 168, 76, 0.1);
+    }
+    .programs-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+    .filter-btn {
+      padding: 8px 20px;
+      border: 2px solid var(--gray-200);
+      border-radius: 9999px;
+      background: transparent;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--gray-500);
+      cursor: pointer;
+      transition: 0.3s ease;
+    }
+    .filter-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    .filter-btn.active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--white);
+    }
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 24px;
+    }
+    .program-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      transition: 0.3s ease;
+      border: 1px solid var(--gray-200);
+    }
+    .program-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+    .program-card-top {
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .pc1 { background: linear-gradient(135deg, #e8f5e9, #c8e6c9); }
+    .pc2 { background: linear-gradient(135deg, #e3f2fd, #bbdefb); }
+    .pc3 { background: linear-gradient(135deg, #fce4ec, #f8bbd0); }
+    .pc4 { background: linear-gradient(135deg, #fff3e0, #ffe0b2); }
+    .pc5 { background: linear-gradient(135deg, #f3e5f5, #e1bee7); }
+    .pc6 { background: linear-gradient(135deg, #e0f7fa, #b2ebf2); }
+    .prog-card-icon { font-size: 28px; }
+    .prog-card-level {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gray-600);
+      background: rgba(255,255,255,0.7);
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+    .program-card-body {
+      padding: 20px 24px 24px;
+    }
+    .program-card-body h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      font-family: 'Playfair Display', serif;
+    }
+    .program-card-body p {
+      font-size: 14px;
+      color: var(--gray-500);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+    .program-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .meta-pill {
+      font-size: 11px;
+      padding: 2px 12px;
+      border-radius: 20px;
+      background: var(--off-white);
+      color: var(--gray-600);
+      border: 1px solid var(--gray-200);
+    }
+    .scholarship-pill {
+      background: var(--gold-pale);
+      color: var(--gold);
+      border-color: var(--gold);
+    }
+    .online-learning-section {
+      background: var(--white);
+      padding: 72px 0;
+    }
+    .online-learning-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .online-benefits {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .online-benefit {
+      font-size: 15px;
+      color: var(--gray-600);
+    }
+    .online-stats-card {
+      background: var(--navy);
+      padding: 40px;
+      border-radius: 16px;
+      color: var(--white);
+      text-align: center;
+    }
+    .online-stat-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 48px;
+      font-weight: 800;
+      color: var(--gold);
+    }
+    .online-stat-label {
+      font-size: 16px;
+      color: rgba(255,255,255,0.7);
+    }
+    .mt-20 { margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Bangtilenydoor Logo" class="logo-image">
+        <div class="logo-text-wrap">
+          <span class="logo-name">Bangtilenydoor</span>
+          <span class="logo-tag">Education Consultancy</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="programs.html" class="active">Programs</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="success-stories.html">Success Stories</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html" class="nav-cta">Apply Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background: linear-gradient(135deg, var(--navy), var(--navy-light));">
+    <div class="page-hero-grid"></div>
+    <div class="container page-hero-content">
+      <div class="hero-badge" style="display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.1); padding: 6px 18px 6px 8px; border-radius: 9999px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.85); margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.08);">
+        <span class="hero-badge-dot" style="display: inline-block; width: 8px; height: 8px; background: var(--gold); border-radius: 50%;"></span>
+        100+ Accredited Programs | Scholarship Eligible
+      </div>
+      <h1>Find Your Perfect <em>Program</em> in Africa & Asia</h1>
+      <p>
+        Choose from 100+ online and on-campus degrees at top universities in India, China, Malaysia, Japan, and across Africa.
+        Flexible, affordable, and backed by scholarship support.
+      </p>
+      <a href="apply.html" class="btn-primary">Get Free Program Matching →</a>
+    </div>
+  </section>
+
+  <!-- PROGRAM STATS -->
+  <div class="program-stats-bar">
+    <div class="container">
+      <div class="program-stats-grid">
+        <div class="program-stat-item">
+          <div class="program-stat-number">100+</div>
+          <div class="program-stat-label">Online & On-Campus Programs</div>
+        </div>
+        <div class="program-stat-item">
+          <div class="program-stat-number">15+</div>
+          <div class="program-stat-label">Partner Universities</div>
+        </div>
+        <div class="program-stat-item">
+          <div class="program-stat-number">50%+</div>
+          <div class="program-stat-label">Avg. Scholarship Aid</div>
+        </div>
+        <div class="program-stat-item">
+          <div class="program-stat-number">20+</div>
+          <div class="program-stat-label">African & Asian Countries</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FILTER + PROGRAMS GRID -->
+  <section style="background: var(--off-white); padding: 72px 0;">
+    <div class="container">
+      <div data-reveal style="text-align: center;">
+        <span class="section-eyebrow">Browse by Level</span>
+        <h2 class="section-title">Choose Your <em>Learning Path</em></h2>
+        <p class="section-desc" style="margin: 0 auto;">
+          Filter by program level to find the perfect match for your academic background and career goals.
+        </p>
+      </div>
+
+      <div class="search-filter-bar" data-reveal>
+        <input type="text" id="programSearch" class="search-input" placeholder="🔍 Search programs by name or country...">
+      </div>
+
+      <div class="programs-filters" data-reveal>
+        <button class="filter-btn active" data-filter="all">All Programs</button>
+        <button class="filter-btn" data-filter="undergraduate">Undergraduate</button>
+        <button class="filter-btn" data-filter="postgraduate">Postgraduate</button>
+        <button class="filter-btn" data-filter="phd">PhD &amp; Research</button>
+        <button class="filter-btn" data-filter="certificate">Certificates</button>
+      </div>
+
+      <div class="programs-grid" id="programsGrid">
+
+        <!-- Program 1: MBA - India -->
+        <div class="program-card" data-level="postgraduate" data-country="india" data-name="MBA Business Administration" data-reveal data-reveal-delay="1">
+          <div class="program-card-top pc1">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Postgraduate · India</div>
+          </div>
+          <div class="program-card-body">
+            <h3>MBA — Business Administration</h3>
+            <p>Advance your leadership career with a globally recognised MBA from top Indian universities. Specializations in Finance, Marketing, HR, and Operations.</p>
+            <div class="program-meta">
+              <span class="meta-pill">2 Years</span>
+              <span class="meta-pill">India</span>
+              <span class="meta-pill">Online & On-Campus</span>
+              <span class="meta-pill scholarship-pill">Up to 50% Scholarship</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 2: BSc Computer Science - India -->
+        <div class="program-card" data-level="undergraduate" data-country="india" data-name="BSc Computer Science" data-reveal data-reveal-delay="2">
+          <div class="program-card-top pc2">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Undergraduate · India</div>
+          </div>
+          <div class="program-card-body">
+            <h3>BSc Computer Science</h3>
+            <p>Build in-demand tech skills with a fully accredited online computer science degree from Indian Institutes of Technology.</p>
+            <div class="program-meta">
+              <span class="meta-pill">3-4 Years</span>
+              <span class="meta-pill">India</span>
+              <span class="meta-pill">Online</span>
+              <span class="meta-pill scholarship-pill">Partial Scholarships Available</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 3: MSc Data Science - China -->
+        <div class="program-card" data-level="postgraduate" data-country="china" data-name="MSc Data Science AI" data-reveal data-reveal-delay="3">
+          <div class="program-card-top pc3">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Postgraduate · China</div>
+          </div>
+          <div class="program-card-body">
+            <h3>MSc Data Science &amp; AI</h3>
+            <p>Master data analytics and artificial intelligence at top Chinese universities with CSC scholarship opportunities.</p>
+            <div class="program-meta">
+              <span class="meta-pill">18 Months</span>
+              <span class="meta-pill">China</span>
+              <span class="meta-pill">On-Campus</span>
+              <span class="meta-pill scholarship-pill">CSC Scholarship Eligible</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 4: BBA - Malaysia -->
+        <div class="program-card" data-level="undergraduate" data-country="malaysia" data-name="BBA Business Finance" data-reveal data-reveal-delay="4">
+          <div class="program-card-top pc4">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Undergraduate · Malaysia</div>
+          </div>
+          <div class="program-card-body">
+            <h3>BBA — Business &amp; Finance</h3>
+            <p>Gain a strong foundation in global business at top Malaysian universities with affordable tuition.</p>
+            <div class="program-meta">
+              <span class="meta-pill">3 Years</span>
+              <span class="meta-pill">Malaysia</span>
+              <span class="meta-pill">On-Campus</span>
+              <span class="meta-pill scholarship-pill">Need-Based Aid</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 5: PhD Research - Japan -->
+        <div class="program-card" data-level="phd" data-country="japan" data-name="PhD Research Programs" data-reveal data-reveal-delay="5">
+          <div class="program-card-top pc5">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">PhD · Japan</div>
+          </div>
+          <div class="program-card-body">
+            <h3>PhD Research Programs</h3>
+            <p>Join MEXT-funded research programs at top Japanese universities. Full funding available for qualified candidates.</p>
+            <div class="program-meta">
+              <span class="meta-pill">3–4 Years</span>
+              <span class="meta-pill">Japan</span>
+              <span class="meta-pill">On-Campus</span>
+              <span class="meta-pill scholarship-pill">MEXT Scholarship Eligible</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 6: Professional Certificates - Online -->
+        <div class="program-card" data-level="certificate" data-country="online" data-name="Professional Certificates" data-reveal data-reveal-delay="6">
+          <div class="program-card-top pc6">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Certificate · Online</div>
+          </div>
+          <div class="program-card-body">
+            <h3>Professional Certificates</h3>
+            <p>Industry-recognised 3–6 month certifications in high-demand fields from African and Asian institutions.</p>
+            <div class="program-meta">
+              <span class="meta-pill">3–6 Months</span>
+              <span class="meta-pill">Online</span>
+              <span class="meta-pill">Anywhere</span>
+              <span class="meta-pill scholarship-pill">Selected Aid Available</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 7: MCA - India -->
+        <div class="program-card" data-level="postgraduate" data-country="india" data-name="MCA Computer Applications" data-reveal data-reveal-delay="7">
+          <div class="program-card-top pc2">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Postgraduate · India</div>
+          </div>
+          <div class="program-card-body">
+            <h3>MCA — Computer Applications</h3>
+            <p>Advance your computing career with an internationally recognised postgraduate program from Indian universities.</p>
+            <div class="program-meta">
+              <span class="meta-pill">2 Years</span>
+              <span class="meta-pill">India</span>
+              <span class="meta-pill">Online</span>
+              <span class="meta-pill scholarship-pill">Partial Aid Available</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 8: B.Com - South Africa -->
+        <div class="program-card" data-level="undergraduate" data-country="africa" data-name="BCom Commerce" data-reveal data-reveal-delay="8">
+          <div class="program-card-top pc1">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Undergraduate · South Africa</div>
+          </div>
+          <div class="program-card-body">
+            <h3>B.Com — Commerce (Hons)</h3>
+            <p>Study commerce, accounting, and economics at top South African universities with regional recognition.</p>
+            <div class="program-meta">
+              <span class="meta-pill">3 Years</span>
+              <span class="meta-pill">South Africa</span>
+              <span class="meta-pill">On-Campus</span>
+              <span class="meta-pill scholarship-pill">Merit-Based Aid</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 9: Medicine (MBBS) - China -->
+        <div class="program-card" data-level="undergraduate" data-country="china" data-name="MBBS Medicine" data-reveal data-reveal-delay="9">
+          <div class="program-card-top pc3">
+            <div class="prog-card-icon">🩺</div>
+            <div class="prog-card-level">Undergraduate · China</div>
+          </div>
+          <div class="program-card-body">
+            <h3>MBBS — Medicine</h3>
+            <p>Study medicine at world-class Chinese universities with WHO-recognized degrees and CSC scholarship opportunities.</p>
+            <div class="program-meta">
+              <span class="meta-pill">5-6 Years</span>
+              <span class="meta-pill">China</span>
+              <span class="meta-pill">On-Campus</span>
+              <span class="meta-pill scholarship-pill">CSC Scholarship Eligible</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+        <!-- Program 10: Nursing - Malaysia -->
+        <div class="program-card" data-level="undergraduate" data-country="malaysia" data-name="Nursing" data-reveal data-reveal-delay="10">
+          <div class="program-card-top pc4">
+            <div class="prog-card-icon"></div>
+            <div class="prog-card-level">Undergraduate · Malaysia</div>
+          </div>
+          <div class="program-card-body">
+            <h3>Bachelor of Nursing</h3>
+            <p>Quality nursing education at affordable costs in Malaysia with international clinical placements.</p>
+            <div class="program-meta">
+              <span class="meta-pill">4 Years</span>
+              <span class="meta-pill">Malaysia</span>
+              <span class="meta-pill">On-Campus</span>
+              <span class="meta-pill scholarship-pill">Partial Scholarships</span>
+            </div>
+            <a href="apply.html" class="btn-card">Get Details →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY STUDY IN AFRICA & ASIA -->
+  <section class="online-learning-section">
+    <div class="container">
+      <div class="online-learning-grid" data-reveal>
+        <div class="online-learning-content">
+          <span class="section-eyebrow">Why Study in Africa & Asia?</span>
+          <h2 style="font-size: 32px; margin-bottom: 16px;">Quality Education at <em>Affordable Costs</em></h2>
+          <p style="color: var(--gray-400); margin-bottom: 24px;">
+            India, China, Malaysia, Japan, and African nations offer world-class education at a fraction of Western costs, 
+            with growing opportunities for international students.
+          </p>
+          <div class="online-benefits">
+            <div class="online-benefit">✓ Affordable tuition fees (50-70% less than Western countries)</div>
+            <div class="online-benefit">✓ Globally recognized degrees and certifications</div>
+            <div class="online-benefit">✓ Rich cultural diversity and experience</div>
+            <div class="online-benefit">✓ Growing job markets and career opportunities</div>
+            <div class="online-benefit">✓ Scholarship opportunities for African students</div>
+          </div>
+          <a href="apply.html" class="btn-primary" style="margin-top: 24px;">Explore Programs →</a>
+        </div>
+        <div class="online-learning-image">
+          <div class="online-stats-card">
+            <div class="online-stat-number">50%</div>
+            <div class="online-stat-label">lower tuition than Western countries</div>
+            <div class="online-stat-number mt-20">50+</div>
+            <div class="online-stat-label">scholarships available for African students</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA STRIP -->
+  <div class="cta-strip" style="background: var(--teal); padding: 48px 0;">
+    <div class="container">
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap;">
+        <div>
+          <h2 style="color: var(--white); font-size: 28px; margin-bottom: 4px;">Can't Find Your Program?</h2>
+          <p style="color: rgba(255,255,255,0.7); font-size: 16px;">We work with 50+ universities across Africa and Asia. Contact us and we'll find the perfect match for you.</p>
+        </div>
+        <a href="contact.html" class="btn-dark" style="background: var(--navy);">Talk to an Advisor →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER - UPDATED -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Bangtilenydoor Logo" class="logo-image">
+            <div class="logo-text-wrap">
+              <span class="logo-name">Bangtilenydoor</span>
+              <span class="logo-tag">EDUCATION CONSULTANCY</span>
+            </div>
+          </a>
+          <p>Empowering students from Africa and Asia with access to global education and scholarships. Your future starts here.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="programs.html">Programs</a>
+            <a href="scholarships.html">Scholarships</a>
+            <a href="success-stories.html">Success Stories</a>
+            <a href="contact.html">Contact</a>
+            <a href="apply.html">Apply Now</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <div class="footer-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-conditions.html">Terms &amp; Conditions</a>
+            <a href="cookie-policy.html">Cookie Policy</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item"><span class="footer-contact-icon">📧</span><span>bangtilenydooroffice@gmail.com</span></div>
+          <div class="footer-contact-item"><span class="footer-contact-icon">📱</span><span>+256 768 864 425</span></div>
+          <div class="footer-contact-item"><span class="footer-contact-icon">🌍</span><span>Global Support Available</span></div>
+          <div class="footer-contact-item"><span class="footer-contact-icon">⏰</span><span>24/7 WhatsApp Support</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Bangtilenydoor Academy. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://wa.me/256768864425" class="social-btn" target="_blank" rel="noopener">💬</a>
+          <a href="mailto:bangtilenydooroffice@gmail.com" class="social-btn">📧</a>
+          <a href="#" class="social-btn">🔗</a>
+          <a href="#" class="social-btn">📷</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp -->
+  <div class="sticky-wa" style="position: fixed; bottom: 24px; right: 24px; z-index: 999;">
+    <a href="https://wa.me/256768864425?text=Hello%2C%20I%27d%20like%20to%20explore%20degree%20programs%20in%20Africa%20or%20Asia.%20Please%20guide%20me."
+       target="_blank" rel="noopener" class="wa-btn" style="display: flex; align-items: center; gap: 8px; padding: 12px 20px; background: #25D366; color: var(--white); border-radius: 9999px; font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);">
+      💬 Chat with Advisor
+    </a>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // Filter functionality
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const programCards = document.querySelectorAll('.program-card');
+      const searchInput = document.getElementById('programSearch');
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+          filterBtns.forEach(b => b.classList.remove('active'));
+          this.classList.add('active');
+          
+          const filter = this.dataset.filter;
+          programCards.forEach(card => {
+            if (filter === 'all' || card.dataset.level === filter) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Search functionality
+      if (searchInput) {
+        searchInput.addEventListener('input', function() {
+          const query = this.value.toLowerCase();
+          programCards.forEach(card => {
+            const name = card.dataset.name ? card.dataset.name.toLowerCase() : '';
+            const country = card.dataset.country ? card.dataset.country.toLowerCase() : '';
+            if (name.includes(query) || country.includes(query)) {
+              card.style.display = 'block';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Bangtilenydoor Academy – Your Trusted Education Partner for Africa & Asia</title>
+  <meta name="description" content="Learn about Bangtilenydoor Academy. We help African students access quality education in India, China, Malaysia, Japan, and across Asia. Free guidance. 95% success rate.">
+  <meta name="keywords" content="about education consultancy, study abroad consultant, African students in Asia, education partner">
+  <meta name="author" content="Bangtilenydoor Academy">
+
+  <!-- Open Graph Tags -->
+  <meta property="og:title" content="About Us | Bangtilenydoor Academy">
+  <meta property="og:description" content="Helping African students access quality education in Asia since 2020. Free guidance. 95% success rate.">
+  <meta property="og:image" content="images/logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Bangtilenydoor Academy">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="shortcut icon" href="images/favicon.ico">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Bangtilenydoor Academy",
+    "url": "https://bangtilenydoor.com",
+    "logo": "https://bangtilenydoor.com/images/logo.png",
+    "description": "Education consultancy helping African students study in India, China, Malaysia, Japan, and across Asia.",
+    "foundingDate": "2020",
+    "founder": {
+      "@type": "Person",
+      "name": "Bangtilenydoor Team"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "customer service",
+      "telephone": "+256768864425",
+      "availableLanguage": ["English"]
+    },
+    "sameAs": [
+      "https://wa.me/256768864425",
+      "mailto:bangtilenydooroffice@gmail.com"
+    ]
+  }
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    .navbar {
+      --bs-navbar-padding-y: 0;
+    }
+    .navbar .container-fluid,
+    .navbar .container {
+      padding: 0;
+    }
+    .navbar-brand {
+      margin: 0;
+      padding: 0;
+    }
+    .nav-link {
+      padding: 0;
+    }
+    .navbar .nav-links {
+      display: flex;
+    }
+    .navbar .nav-inner {
+      width: 100%;
+    }
+    .page-hero {
+      position: relative;
+      overflow: hidden;
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+    }
+    .page-hero-grid {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 1;
+      background-image: 
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      color: var(--white);
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .page-hero-content h1 {
+      font-size: clamp(2.4rem, 5vw, 3.6rem);
+      color: var(--white);
+    }
+    .page-hero-content h1 em {
+      color: var(--gold);
+      font-style: italic;
+    }
+    .page-hero-content p {
+      color: rgba(255,255,255,0.7);
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .about-image-placeholder {
+      background: var(--off-white);
+      border-radius: 16px;
+      padding: 60px 40px;
+      text-align: center;
+      border: 2px dashed var(--gray-300);
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .about-image-icon {
+      font-size: 72px;
+      margin-bottom: 16px;
+    }
+    .story-stats {
+      background: var(--off-white);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .stat-number-sm {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .stat-label-sm {
+      font-size: 13px;
+      color: var(--gray-500);
+    }
+    .mission-point {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .mission-icon {
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 18px;
+    }
+    .difference-card {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 16px;
+      text-align: center;
+      height: 100%;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      border: 1px solid var(--gray-200);
+      transition: 0.3s ease;
+    }
+    .difference-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    }
+    .difference-icon {
+      font-size: 36px;
+      margin-bottom: 12px;
+    }
+    .team-card {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 16px;
+      text-align: center;
+      height: 100%;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .team-avatar {
+      font-size: 48px;
+      margin-bottom: 12px;
+    }
+    .team-badge {
+      display: inline-block;
+      font-size: 12px;
+      background: var(--gold-pale);
+      color: var(--gold);
+      padding: 4px 16px;
+      border-radius: 20px;
+      margin-top: 8px;
+    }
+    .value-card {
+      background: var(--white);
+      padding: 30px;
+      border-radius: 16px;
+      height: 100%;
+      border-left: 4px solid var(--gold);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .value-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--gold-pale);
+      margin-bottom: 8px;
+    }
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 24px;
+    }
+    .partner-item {
+      background: var(--white);
+      padding: 24px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    .partner-flag {
+      font-size: 36px;
+      margin-bottom: 8px;
+    }
+    .cta-box {
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      padding: 60px;
+      border-radius: 16px;
+      text-align: center;
+      color: var(--white);
+    }
+    .cta-box h2 {
+      color: var(--white);
+      font-size: 32px;
+    }
+    .cta-box p {
+      color: rgba(255,255,255,0.7);
+      font-size: 16px;
+      margin-bottom: 24px;
+    }
+    .cta-buttons {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Bangtilenydoor Academy Logo" class="logo-image">
+        <div class="logo-text-wrap">
+          <span class="logo-name">Bangtilenydoor</span>
+          <span class="logo-tag">Education Consultancy</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about-us.html" class="active">About Us</a>
+        <a href="programs.html">Programs</a>
+        <a href="scholarships.html">Scholarships</a>
+        <a href="success-stories.html">Success Stories</a>
+        <a href="contact.html">Contact</a>
+        <a href="apply.html" class="nav-cta">Apply Now</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero" style="background: linear-gradient(135deg, var(--navy), var(--navy-light));">
+    <div class="page-hero-grid"></div>
+    <div class="container page-hero-content">
+      <div class="hero-badge" style="display: inline-flex; align-items: center; gap: 10px; background: rgba(255,255,255,0.1); padding: 6px 18px 6px 8px; border-radius: 9999px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.85); margin-bottom: 24px; border: 1px solid rgba(255,255,255,0.08);">
+        <span class="hero-badge-dot" style="display: inline-block; width: 8px; height: 8px; background: var(--gold); border-radius: 50%;"></span>
+        Empowering African Students Since 2023
+      </div>
+      <h1>About <em>Bangtilenydoor Academy</em></h1>
+      <p>
+        We are on a mission to help African students access quality, affordable education 
+        in India, China, Malaysia, Japan, and across Asia — completely free of charge.
+      </p>
+    </div>
+  </section>
+
+  <!-- OUR STORY SECTION -->
+  <section style="background: var(--white); padding: 72px 0;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6" data-reveal>
+          <span class="section-eyebrow">Our Story</span>
+          <h2 style="font-size: 36px; margin-bottom: 20px;">From a Dream to <em>Reality</em></h2>
+          <p style="color: var(--gray-600); margin-bottom: 20px; line-height: 1.7;">
+            Bangtilenydoor Academy was founded with a simple but powerful belief: <strong>every African student 
+            deserves access to quality global education, regardless of their financial background.</strong>
+          </p>
+          <p style="color: var(--gray-600); margin-bottom: 20px; line-height: 1.7;">
+            We saw too many talented students give up on their dreams of studying abroad because of 
+            complicated application processes, lack of guidance, and financial barriers. So we decided 
+            to do something about it.
+          </p>
+          <p style="color: var(--gray-600); margin-bottom: 20px; line-height: 1.7;">
+            Today, we've helped <strong>100+ students</strong> from across Africa secure admissions and 
+            scholarships at top universities in India, China, Malaysia, Japan, and other Asian countries. 
+            And we're just getting started.
+          </p>
+          <div class="story-stats mt-4">
+            <div class="row">
+              <div class="col-4">
+                <div class="stat-number-sm">100+</div>
+                <div class="stat-label-sm">Students Placed</div>
+              </div>
+              <div class="col-4">
+                <div class="stat-number-sm">95%</div>
+                <div class="stat-label-sm">Success Rate</div>
+              </div>
+              <div class="col-4">
+                <div class="stat-number-sm">15+</div>
+                <div class="stat-label-sm">Partner Universities</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-reveal data-reveal-delay="1">
+          <div class="about-image-placeholder">
+            <div class="about-image-icon"></div>
+            <p style="font-weight: 600; color: var(--gray-600);">Students celebrating graduation</p>
+            <small style="color: var(--gray-400);">Real students, real dreams, real success</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR MISSION SECTION -->
+  <section style="background: var(--off-white); padding: 72px 0;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 order-lg-2" data-reveal>
+          <span class="section-eyebrow">Our Mission</span>
+          <h2 style="font-size: 36px; margin-bottom: 20px;">Making Global Education <em>Accessible</em></h2>
+          <p style="color: var(--gray-600); margin-bottom: 20px; line-height: 1.7;">
+            Our mission is to bridge the gap between African students and quality educational opportunities 
+            in Asia. We believe that <strong>financial limitations should never be a barrier to education.</strong>
+          </p>
+          <div class="mission-points">
+            <div class="mission-point">
+              <div class="mission-icon">✓</div>
+              <div>Provide 100% free consultation and guidance</div>
+            </div>
+            <div class="mission-point">
+              <div class="mission-icon">✓</div>
+              <div>Match students with affordable, quality programs</div>
+            </div>
+            <div class="mission-point">
+              <div class="mission-icon">✓</div>
+              <div>Help secure scholarships worth up to $1k</div>
+            </div>
+            <div class="mission-point">
+              <div class="mission-icon">✓</div>
+              <div>Support students from application to arrival</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 order-lg-1" data-reveal data-reveal-delay="1">
+          <div class="about-image-placeholder">
+            <div class="about-image-icon"></div>
+            <p style="font-weight: 600; color: var(--gray-600);">Connecting Africa to Asia</p>
+            <small style="color: var(--gray-400);">Building bridges through education</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT MAKES US DIFFERENT -->
+  <section style="background: var(--white); padding: 72px 0;">
+    <div class="container">
+      <div data-reveal style="text-align: center; margin-bottom: 48px;">
+        <span class="section-eyebrow">Why Students Choose Us</span>
+        <h2 class="section-title">What Makes Us <em>Different</em></h2>
+        <p class="section-desc" style="margin: 0 auto;">
+          We don't just advise — we walk with you every step of the way.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4" data-reveal data-reveal-delay="1">
+          <div class="difference-card">
+            <div class="difference-icon"></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">100% Free Service</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">No hidden fees, no commissions. We never charge students for our guidance and support.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="2">
+          <div class="difference-card">
+            <div class="difference-icon"></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">24-Hour Response</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">Quick replies via WhatsApp and email. You'll never be left waiting for answers.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="3">
+          <div class="difference-card">
+            <div class="difference-icon"></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">95% Success Rate</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">Proven track record with 1,000+ successful student placements.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="4">
+          <div class="difference-card">
+            <div class="difference-icon"></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">1k+ Scholarships</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">We've helped students secure over 1,000 scholarships worth up to $1,000 each.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="5">
+          <div class="difference-card">
+            <div class="difference-icon"></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">15+ Countries</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">Serving students from across Africa and connecting them to Asian universities.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="6">
+          <div class="difference-card">
+            <div class="difference-icon"></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">End-to-End Support</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">From career guidance to visa assistance and pre-departure orientation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR VALUES SECTION -->
+  <section style="background: var(--off-white); padding: 72px 0;">
+    <div class="container">
+      <div data-reveal style="text-align: center; margin-bottom: 48px;">
+        <span class="section-eyebrow">Our Core Values</span>
+        <h2 class="section-title">What Guides <em>Everything We Do</em></h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4" data-reveal data-reveal-delay="1">
+          <div class="value-card">
+            <div class="value-number">01</div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Integrity</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">We are honest, transparent, and always act in our students' best interests.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="2">
+          <div class="value-card">
+            <div class="value-number">02</div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Excellence</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">We strive for the highest quality in everything we do.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="3">
+          <div class="value-card">
+            <div class="value-number">03</div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Accessibility</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">Quality education should be available to everyone, regardless of background.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="4">
+          <div class="value-card">
+            <div class="value-number">04</div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Empathy</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">We understand the challenges students face and support them with care.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="5">
+          <div class="value-card">
+            <div class="value-number">05</div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Innovation</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">We continuously improve our services to better serve our students.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-reveal data-reveal-delay="6">
+          <div class="value-card">
+            <div class="value-number">06</div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">Community</h3>
+            <p style="color: var(--gray-500); font-size: 14px; line-height: 1.6;">We build lasting relationships and a supportive alumni network.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA SECTION -->
+  <section style="background: var(--white); padding: 60px 0;">
+    <div class="container">
+      <div class="cta-box" data-reveal>
+        <h2>Ready to Start Your Journey?</h2>
+        <p>Join 1,000+ students who transformed their futures with our guidance.</p>
+        <div class="cta-buttons">
+          <a href="apply.html" class="btn-primary">Apply Now — It's Free →</a>
+          <a href="contact.html" class="btn-outline" style="color: var(--teal); border-color: var(--teal);">Contact Us →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER - UPDATED -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.png" alt="Bangtilenydoor Logo" class="logo-image">
+            <div class="logo-text-wrap">
+              <span class="logo-name">Bangtilenydoor</span>
+              <span class="logo-tag">EDUCATION CONSULTANCY</span>
+            </div>
+          </a>
+          <p>Empowering students from Africa and Asia with access to global education and scholarships. Your future starts here.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about-us.html">About Us</a>
+            <a href="programs.html">Programs</a>
+            <a href="scholarships.html">Scholarships</a>
+            <a href="success-stories.html">Success Stories</a>
+            <a href="contact.html">Contact</a>
+            <a href="apply.html">Apply Now</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <div class="footer-links">
+            <a href="privacy-policy.html">Privacy Policy</a>
+            <a href="terms-conditions.html">Terms &amp; Conditions</a>
+            <a href="cookie-policy.html">Cookie Policy</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item"><span class="footer-contact-icon">📧</span><span>bangtilenydooroffice@gmail.com</span></div>
+          <div class="footer-contact-item"><span class="footer-contact-icon">📱</span><span>+256 768 864 425</span></div>
+          <div class="footer-contact-item"><span class="footer-contact-icon">🌍</span><span>Global Support Available</span></div>
+          <div class="footer-contact-item"><span class="footer-contact-icon">⏰</span><span>24/7 WhatsApp Support</span></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Bangtilenydoor Academy. All rights reserved.</span>
+        <div class="footer-socials">
+          <a href="https://wa.me/256768864425" class="social-btn" target="_blank" rel="noopener">💬</a>
+          <a href="mailto:bangtilenydooroffice@gmail.com" class="social-btn">📧</a>
+          <a href="#" class="social-btn">🔗</a>
+          <a href="#" class="social-btn">📷</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky WhatsApp -->
+  <div class="sticky-wa" style="position: fixed; bottom: 24px; right: 24px; z-index: 999;">
+    <a href="https://wa.me/256768864425?text=Hello%2C%20I%20visited%20the%20About%20Us%20page%20and%20would%20like%20to%20learn%20more%20about%20studying%20in%20Asia."
+       target="_blank" rel="noopener" class="wa-btn" style="display: flex; align-items: center; gap: 8px; padding: 12px 20px; background: #25D366; color: var(--white); border-radius: 9999px; font-weight: 600; font-size: 14px; text-decoration: none; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);;">
+      💬 Chat with Advisor
+    </a>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  
+  <!-- Scroll Reveal Animation -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const revealElements = document.querySelectorAll('[data-reveal]');
+      if (revealElements.length > 0) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('revealed');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+        revealElements.forEach(el => observer.observe(el));
+      }
+    });
+  </script>
+</body>
+</html>
